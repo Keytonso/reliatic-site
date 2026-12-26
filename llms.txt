@@ -1,0 +1,10 @@
+# Reliable: Personal Promises
+> A calm, private promise tracker for iPhone and iPad. Every promise starts with a reason. Free, no account, no ads, no analytics, no network access.
+
+Reliable helps people keep the promises they make to themselves. A user names a promise, writes why it matters, optionally adds a cue and reminder, and checks it off daily. The app shows a 30-day reliability rate (promises kept divided by promises due) and streaks. It has Home Screen and Lock Screen widgets. All data stays on the device.
+
+- [Home](https://reliable.keyton.dk/): what it does and FAQ
+- [Support](https://reliable.keyton.dk/support.html): common questions and how to get help
+- [Privacy policy](https://reliable.keyton.dk/privacy.html): what data is handled (none leaves the device)
+
+Status: not yet released on the App Store. Requires iOS 17 or later.
